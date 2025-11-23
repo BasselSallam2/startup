@@ -1,0 +1,11 @@
+import GenericController from "@shared/generic.controller";
+import {{lowerCase name}}Service from "./{{lowerCase name}}.service";
+import type { I{{upperCase name}} } from "./{{lowerCase name}}.interface";
+
+class {{lowerCase name}}Controller extends GenericController<I{{upperCase name}}> {
+	constructor() {
+		super({{lowerCase name}}Service);
+	}
+}
+
+export default new {{lowerCase name}}Controller();

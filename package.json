@@ -22,7 +22,8 @@
     "build": "bun build ./src/server.ts --outdir ./dist --external \"*\"",
     "start": "bun src/server.ts",
     "start:dev": "dotenvx run -f .env.dev -- bun --watch src/server.ts",
-    "start:prod": "dotenvx run -f .env.prod -- bun --watch src/server.ts"
+    "start:prod": "dotenvx run -f .env.prod -- bun --watch src/server.ts",
+    "plop":"plop"
   },
   "dependencies": {
     "@dotenvx/dotenvx": "^1.51.0",
@@ -43,8 +44,10 @@
     "jsonwebtoken": "^9.0.2",
     "mime": "4.0.3",
     "mongoose": "^8.19.1",
+    "morgan": "^1.10.1",
     "supertest": "6.3.3",
     "ts-cache-mongoose": "^1.7.5",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "winston": "^3.18.3"
   }
 }

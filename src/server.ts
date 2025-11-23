@@ -4,6 +4,7 @@ import { devLogger } from "@utils/devLogger";
 import { getEnv } from "@utils/envHelper";
 import app from "app";
 
+
 const startServer = async () => {
 	await connectDB();
 	devLogger("Server Connected With DB Successfully");

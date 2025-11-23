@@ -1,0 +1,12 @@
+import { Router } from "express";
+import {{lowerCase name}}Controller from "./{{lowerCase name}}.controller";
+import { protect } from "@middleware/auth.middleware";
+
+const router = Router();
+
+
+router.route("/")
+.get({{lowerCase name}}Controller.getAll)
+
+
+export { router as {{lowerCase name}}Router };

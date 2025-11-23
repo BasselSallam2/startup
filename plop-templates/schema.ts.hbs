@@ -1,0 +1,22 @@
+import type { Model } from "mongoose";
+import { Schema, model, models } from "mongoose";
+import type { I{{upperCase name}} } from "./{{lowerCase name}}.interface";
+
+
+export const {{lowerCase name}}Schema = new Schema<I{{upperCase name}}>(
+	{
+		
+	},
+	{
+		timestamps: true,
+		toJSON: {
+			transform(doc, ret) {
+				delete ret.__v;
+			},
+		},
+	}
+);
+
+const {{lowerCase name}}Model = (models.{{PascalCase name}} || model<I{{upperCase name}}>("{{PascalCase name}}", {{lowerCase name}}Schema)) as Model<I{{upperCase name}}>;
+
+export { {{lowerCase name}}Model };

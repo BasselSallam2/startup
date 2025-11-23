@@ -1,10 +1,11 @@
 import type { NextFunction, Request , Response } from "express"
 import { ApiError } from "./ApiError.handler";
 import { devLogger } from "@utils/devLogger";
+import { logger } from "@config/logger.config";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const globalErrorHandler = (err:any , req:Request , res:Response , _next:NextFunction) => {
-    devLogger(err);
+    // devLogger(err);
     
     //APIErros
     if(err instanceof ApiError){
@@ -47,5 +48,6 @@ export const globalErrorHandler = (err:any , req:Request , res:Response , _next:
         status: "fail",
         message: "Something went wrong"
     }
+    logger.error(err);
     return res.status(500).json(errorObject);
 }
